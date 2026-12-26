@@ -1,0 +1,28 @@
+[project]
+name = "kaerntner-whisper-lora"
+version = "0.1.0"
+description = "LoRA fine-tuning of Whisper large-v3-turbo for Carinthian dialect to Standard German"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "torch>=2.8.0",
+    "pytorch-triton-rocm; sys_platform == 'linux' and platform_machine == 'x86_64'",
+    "transformers>=4.45,<5.0",
+    "peft>=0.13",
+    "accelerate>=1.0",
+    "soundfile>=0.12",
+    "numpy>=1.26",
+    "jiwer>=3.0",
+    "safetensors>=0.4",
+    "huggingface-hub>=0.25",
+    "ctranslate2>=4.4",
+    "faster-whisper>=1.1",
+]
+
+[[tool.uv.index]]
+name = "pytorch-rocm"
+url = "https://download.pytorch.org/whl/rocm6.4"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-rocm" }
+pytorch-triton-rocm = { index = "pytorch-rocm" }

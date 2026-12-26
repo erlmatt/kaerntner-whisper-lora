@@ -1,0 +1,300 @@
+{"id": "p001", "category": "ki", "text": "Schau dir das Git-Diff an und sag mir, wo der Fehler liegt."}
+{"id": "p002", "category": "dialekt", "text": "Ich habe das heute einfach nicht mehr geschafft, weil es so spät war."}
+{"id": "p003", "category": "alltag", "text": "Erinnere mich morgen um acht Uhr an den Zahnarzttermin."}
+{"id": "p004", "category": "zahlen", "text": "Die Rechnung beträgt genau siebenundvierzig Euro fünfzig inklusive Mehrwertsteuer."}
+{"id": "p005", "category": "ki", "text": "Erstell mir ein Python-Skript, das alle CSV-Dateien in einem Ordner zusammenführt."}
+{"id": "p006", "category": "dialekt", "text": "Das ist nur ein kleines Problem, das lösen wir gleich miteinander."}
+{"id": "p007", "category": "alltag", "text": "Schreib eine kurze Nachricht an Lukas, dass ich zehn Minuten später komme."}
+{"id": "p008", "category": "ki", "text": "Fasse diesen Text in fünf kurzen Stichpunkten auf Deutsch zusammen."}
+{"id": "p009", "category": "dialekt", "text": "Wir gehen später noch hinunter in den Keller und holen die Werkzeuge."}
+{"id": "p010", "category": "alltag", "text": "Wie wird das Wetter morgen Nachmittag in Klagenfurt?"}
+{"id": "p011", "category": "ki", "text": "Warum stürzt der Docker-Container beim Starten sofort wieder ab?"}
+{"id": "p012", "category": "zahlen", "text": "Der lokale Server läuft auf Port acht null acht null ohne Passwort."}
+{"id": "p013", "category": "ki", "text": "Schreib mir einen Unit-Test für diese Funktion mit allen wichtigen Randfällen."}
+{"id": "p014", "category": "dialekt", "text": "Ich weiß wirklich nicht, ob ich da überhaupt mitgehen möchte."}
+{"id": "p015", "category": "alltag", "text": "Setze Milch, Brot, Äpfel und Kaffee auf meine Einkaufsliste."}
+{"id": "p016", "category": "zahlen", "text": "Mein Flug geht am vierzehnten Mai um sechs Uhr fünfundzwanzig."}
+{"id": "p017", "category": "ki", "text": "Erkläre mir den Unterschied zwischen einem Rebase und einem normalen Merge in Git."}
+{"id": "p018", "category": "dialekt", "text": "Er hat mir gestern erzählt, dass er nächste Woche nicht da ist."}
+{"id": "p019", "category": "alltag", "text": "Mach das Licht im Arbeitszimmer aus und stelle die Heizung etwas niedriger."}
+{"id": "p020", "category": "ki", "text": "Übersetze diese Fehlermeldung und sag mir den einfachsten Fix dafür."}
+{"id": "p021", "category": "dialekt", "text": "Da brauchen wir nicht lange reden, das machen wir einfach anders."}
+{"id": "p022", "category": "alltag", "text": "Stelle einen Timer auf zwölf Minuten für die Nudeln."}
+{"id": "p023", "category": "ki", "text": "Refaktoriere diese Datei so, dass die Funktionen kürzer und besser lesbar sind."}
+{"id": "p024", "category": "zahlen", "text": "Die Datei ist zwei Komma vier Gigabyte groß und dauert ungefähr drei Minuten."}
+{"id": "p025", "category": "ki", "text": "Welcher Linux-Befehl zeigt mir die größten Dateien im aktuellen Verzeichnis an?"}
+{"id": "p026", "category": "dialekt", "text": "Ich bin heute schon den ganzen Tag ziemlich müde und unkonzentriert."}
+{"id": "p027", "category": "alltag", "text": "Notiere die Idee für das Wochenende: zuerst wandern, dann essen gehen."}
+{"id": "p028", "category": "zahlen", "text": "Die CPU-Auslastung liegt bei achtundneunzig Prozent und der Lüfter läuft voll."}
+{"id": "p029", "category": "ki", "text": "Prüfe, ob in dieser JSON-Datei ein Syntaxfehler oder ein fehlendes Komma steckt."}
+{"id": "p030", "category": "dialekt", "text": "Hast du vielleicht ein bisschen Zeit, damit wir uns das kurz anschauen?"}
+{"id": "p031", "category": "alltag", "text": "Öffne meinen Kalender und zeig mir alle Termine für diese Woche."}
+{"id": "p032", "category": "ki", "text": "Gib mir drei konkrete Verbesserungsvorschläge für diese API-Schnittstelle."}
+{"id": "p033", "category": "dialekt", "text": "Deshalb bin ich auch früher weggefahren, damit ich nicht im Stau stehe."}
+{"id": "p034", "category": "alltag", "text": "Vergiss nicht, heute Abend die Wäsche aus der Maschine zu nehmen."}
+{"id": "p035", "category": "ki", "text": "Erstelle eine Commit-Nachricht auf Englisch, die genau diese Änderungen beschreibt."}
+{"id": "p036", "category": "zahlen", "text": "Wir treffen uns um halb zehn beim Eingang neben der Garage Nummer vier."}
+{"id": "p037", "category": "ki", "text": "Warum liefert dieser REST-Endpunkt den Statuscode vierhundertvier zurück?"}
+{"id": "p038", "category": "dialekt", "text": "Nichts hat funktioniert, bis ich den Rechner einfach neu gestartet habe."}
+{"id": "p039", "category": "alltag", "text": "Rufe die Nummer von der Werkstatt an und frag nach dem Auto."}
+{"id": "p040", "category": "zahlen", "text": "Die Version zwei Punkt eins Punkt null hat insgesamt siebzehn neue Änderungen."}
+{"id": "p041", "category": "ki", "text": "Schreib eine SQL-Abfrage, die alle doppelten Einträge in der Tabelle findet."}
+{"id": "p042", "category": "dialekt", "text": "Sie haben uns gesagt, dass wir erst am Montag wiederkommen sollen."}
+{"id": "p043", "category": "alltag", "text": "Spiele eine ruhige Playlist, während ich meine E-Mails beantworte."}
+{"id": "p044", "category": "ki", "text": "Vergleiche diese beiden Bibliotheken und sag mir, welche schneller installiert ist."}
+{"id": "p045", "category": "dialekt", "text": "Mir ist völlig egal, wie wir es nennen, Hauptsache es funktioniert zuverlässig."}
+{"id": "p046", "category": "alltag", "text": "Lege eine neue Aufgabe an: Steuererklärung bis Ende des Monats fertigstellen."}
+{"id": "p047", "category": "ki", "text": "Zeig mir mit einem kurzen Beispiel, wie async und await in Python funktionieren."}
+{"id": "p048", "category": "zahlen", "text": "Der Akku ist nur noch bei dreizehn Prozent, ich muss sofort laden."}
+{"id": "p049", "category": "ki", "text": "Analysiere diesen Stacktrace und markiere die Zeile, die den Absturz auslöst."}
+{"id": "p050", "category": "dialekt", "text": "Trotzdem habe ich noch einmal nachgefragt, weil mir etwas komisch vorgekommen ist."}
+{"id": "p051", "category": "alltag", "text": "Mach die Lautstärke leiser, ich bin gerade in einem wichtigen Gespräch."}
+{"id": "p052", "category": "zahlen", "text": "Das Paket wiegt zwölf Komma fünf Kilogramm und kostet neun Euro neunzig."}
+{"id": "p053", "category": "ki", "text": "Schreibe ein Bash-Skript, das jede Nacht ein Backup von diesem Ordner erstellt."}
+{"id": "p054", "category": "dialekt", "text": "Das haben wir früher schon einmal probiert und es hat nicht gehalten."}
+{"id": "p055", "category": "alltag", "text": "Trage für Freitagabend um neunzehn Uhr ein Treffen mit Anna ein."}
+{"id": "p056", "category": "ki", "text": "Wie kann ich unter Linux prüfen, welcher Prozess den Port blockiert?"}
+{"id": "p057", "category": "dialekt", "text": "Gib mir bitte das Buch herüber, das dort drüben auf dem Tisch liegt."}
+{"id": "p058", "category": "alltag", "text": "Ich brauche heute unbedingt noch eine halbe Stunde Ruhe vor dem Abendessen."}
+{"id": "p059", "category": "ki", "text": "Füge zu dieser Funktion eine klare Fehlerbehandlung mit verständlichen Meldungen hinzu."}
+{"id": "p060", "category": "zahlen", "text": "Der Rabatt gilt noch bis zum einunddreißigsten Dezember mit zwanzig Prozent."}
+{"id": "p061", "category": "ki", "text": "Erstelle mir eine Checkliste für das Deployment auf dem neuen Server."}
+{"id": "p062", "category": "dialekt", "text": "Wenn es morgen nicht regnet, fahren wir mit dem Fahrrad in die Stadt."}
+{"id": "p063", "category": "alltag", "text": "Speichere diese Adresse als neuen Kontakt für die Firma ab."}
+{"id": "p064", "category": "zahlen", "text": "Wir haben insgesamt dreihundertvierzig Datensätze in vierzehn Sekunden verarbeitet."}
+{"id": "p065", "category": "ki", "text": "Kürze diese Antwort deutlich ab und lass den ganzen technischen Ballast weg."}
+{"id": "p066", "category": "dialekt", "text": "Er schaut immer noch so drein, als ob er etwas vergessen hätte."}
+{"id": "p067", "category": "alltag", "text": "Schau nach, ob morgen früh um sieben Uhr ein Zug nach Wien fährt."}
+{"id": "p068", "category": "ki", "text": "Baue mir einen regulären Ausdruck, der deutsche Postleitzahlen zuverlässig erkennt."}
+{"id": "p069", "category": "dialekt", "text": "Ich glaube nicht, dass wir dafür wirklich ein neues Werkzeug kaufen müssen."}
+{"id": "p070", "category": "alltag", "text": "Lies mir meine letzten drei offenen Erinnerungen für heute vor."}
+{"id": "p071", "category": "ki", "text": "Optimiere diese Schleife so, dass sie weniger Arbeitsspeicher verbraucht."}
+{"id": "p072", "category": "zahlen", "text": "Die Raumtemperatur liegt bei einundzwanzig Komma fünf Grad und ist angenehm."}
+{"id": "p073", "category": "ki", "text": "Schreib eine kurze Dokumentation für dieses Skript mit Beispielaufrufen."}
+{"id": "p074", "category": "dialekt", "text": "Komm schnell her, ich möchte dir etwas Wichtiges auf dem Bildschirm zeigen."}
+{"id": "p075", "category": "alltag", "text": "Antworte auf die Mail, dass ich dem Termin am Dienstag zustimme."}
+{"id": "p076", "category": "zahlen", "text": "Der Download ist bei sechsundsiebzig Prozent und läuft mit fünfzig Megabit."}
+{"id": "p077", "category": "ki", "text": "Mach daraus eine übersichtliche Tabelle mit Name, Zweck und Beispielwert."}
+{"id": "p078", "category": "dialekt", "text": "Du musst mir nicht alles erklären, zeig mir einfach den ersten Schritt."}
+{"id": "p079", "category": "alltag", "text": "Wecke mich morgen um sechs Uhr dreißig ohne Schlummerfunktion."}
+{"id": "p080", "category": "ki", "text": "Wie mache ich die letzte Änderung in Git sauber rückgängig?"}
+{"id": "p081", "category": "dialekt", "text": "Heute haben wir gar keine Lust mehr, noch weiter in der Werkstatt zu stehen."}
+{"id": "p082", "category": "alltag", "text": "Gib mir bitte Bescheid, sobald das Dokument fertig heruntergeladen ist."}
+{"id": "p083", "category": "ki", "text": "Prüfe diesen Pull Request auf Sicherheitslücken und unnötige Abhängigkeiten."}
+{"id": "p084", "category": "zahlen", "text": "Auf dem Konto sind noch eintausendzweihundertfünfzig Euro für diesen Monat frei."}
+{"id": "p085", "category": "ki", "text": "Generiere fünf gute Namen für dieses Projekt, die man sich leicht merkt."}
+{"id": "p086", "category": "dialekt", "text": "Er wollte unbedingt recht behalten, obwohl der Fehler klar bei ihm lag."}
+{"id": "p087", "category": "alltag", "text": "Suche das Rezept für den Kaiserschmarrn mit vier Eiern heraus."}
+{"id": "p088", "category": "zahlen", "text": "Das Zimmer ist fünf Meter zwanzig lang und drei Meter achtzig breit."}
+{"id": "p089", "category": "ki", "text": "Wandle diese YAML-Konfiguration in eine gültige TOML-Datei um."}
+{"id": "p090", "category": "dialekt", "text": "Wir sind gestern Abend ziemlich spät erst wieder nach Hause gekommen."}
+{"id": "p091", "category": "alltag", "text": "Verschiebe den Termin von Montag auf Mittwoch zur gleichen Uhrzeit."}
+{"id": "p092", "category": "ki", "text": "Sag mir ehrlich, ob diese Architektur für ein kleines Projekt zu kompliziert ist."}
+{"id": "p093", "category": "dialekt", "text": "Ich finde meinen Schlüssel nirgends, dabei habe ich ihn gerade noch gehabt."}
+{"id": "p094", "category": "alltag", "text": "Kaufe auf dem Heimweg noch Schrauben, Dübel und eine Rolle Klebeband."}
+{"id": "p095", "category": "ki", "text": "Schreib mir ein kleines Dockerfile für diese Python-Anwendung ohne unnötige Pakete."}
+{"id": "p096", "category": "zahlen", "text": "Der Fehler trat um vierzehn Uhr achtunddreißig zum allerersten Mal auf."}
+{"id": "p097", "category": "ki", "text": "Beantworte die Frage in maximal drei Sätzen ohne Einleitung oder Fazit."}
+{"id": "p098", "category": "dialekt", "text": "Es wäre wirklich nett, wenn du mir kurz mit dem Kabel helfen könntest."}
+{"id": "p099", "category": "alltag", "text": "Lösche alle erledigten Punkte aus der Liste für den Umzug."}
+{"id": "p100", "category": "zahlen", "text": "Die Festplatte hat noch zweihundertfünfundfünfzig Gigabyte freien Speicherplatz."}
+{"id": "p101", "category": "ki", "text": "Warum benutzt dieses Modell so viel Grafikspeicher während der Verarbeitung?"}
+{"id": "p102", "category": "dialekt", "text": "Das ist mir schon klar, aber es dauert trotzdem doppelt so lange."}
+{"id": "p103", "category": "alltag", "text": "Prüfe, ob die Haustür abgeschlossen und alle Fenster gekippt sind."}
+{"id": "p104", "category": "ki", "text": "Gib mir den genauen SSH-Befehl, um diesen Port sicher weiterzuleiten."}
+{"id": "p105", "category": "dialekt", "text": "Ich habe überhaupt keine Ahnung, warum die Lampe schon wieder flackert."}
+{"id": "p106", "category": "alltag", "text": "Schicke mir eine kurze Zusammenfassung der heutigen Besprechung per E-Mail."}
+{"id": "p107", "category": "ki", "text": "Suche alle Stellen im Code, an denen diese Umgebungsvariable gelesen wird."}
+{"id": "p108", "category": "zahlen", "text": "Jede einzelne Aufnahme sollte zwischen drei und acht Sekunden lang sein."}
+{"id": "p109", "category": "ki", "text": "Formuliere diese E-Mail höflich, aber trotzdem bestimmt und klar."}
+{"id": "p110", "category": "dialekt", "text": "Wenn du willst, kannst du dir ruhig noch ein Stück Kuchen nehmen."}
+{"id": "p111", "category": "alltag", "text": "Blockiere den Freitagvormittag in meinem Kalender für konzentrierte Arbeit."}
+{"id": "p112", "category": "zahlen", "text": "Das Kabel hat einen Querschnitt von zwei Komma fünf Quadratmillimetern."}
+{"id": "p113", "category": "ki", "text": "Zeig mir, wie ich ein lokales Modell mit quantisierten Gewichten starte."}
+{"id": "p114", "category": "dialekt", "text": "Manchmal geht alles von allein und manchmal hakt es an jeder Kleinigkeit."}
+{"id": "p115", "category": "alltag", "text": "Sag mir, wie lange die Fahrt von Villach nach Graz aktuell dauert."}
+{"id": "p116", "category": "ki", "text": "Erkläre diesen Algorithmus Schritt für Schritt an einem einfachen Zahlenbeispiel."}
+{"id": "p117", "category": "dialekt", "text": "Das hätte ich wirklich nicht gedacht, dass der Test gleich beim ersten Mal klappt."}
+{"id": "p118", "category": "alltag", "text": "Erstelle eine Packliste für drei Tage in den Bergen im Herbst."}
+{"id": "p119", "category": "ki", "text": "Sortiere die Ausgaben nach Wichtigkeit und hebe kritische Fehler deutlich hervor."}
+{"id": "p120", "category": "zahlen", "text": "Die Lizenz gilt für genau zwölf Monate ab dem ersten Januar."}
+{"id": "p121", "category": "ki", "text": "Finde heraus, warum der Build in der Pipeline plötzlich fehlschlägt."}
+{"id": "p122", "category": "dialekt", "text": "Sie kommen erst am Nachmittag vorbei, weil sie vorher noch einkaufen müssen."}
+{"id": "p123", "category": "alltag", "text": "Stelle mein Telefon auf stumm, bis meine Pause vorbei ist."}
+{"id": "p124", "category": "zahlen", "text": "Die Lernrate steht aktuell auf null Komma null null null zwei."}
+{"id": "p125", "category": "ki", "text": "Ergänze die Typ-Hinweise in dieser Python-Klasse vollständig und sauber."}
+{"id": "p126", "category": "dialekt", "text": "Ich mag heute nicht mehr diskutieren, wir entscheiden das einfach morgen."}
+{"id": "p127", "category": "alltag", "text": "Mach eine Notiz, dass das Öl beim Auto in zweitausend Kilometern fällig ist."}
+{"id": "p128", "category": "ki", "text": "Schreib ein Systemd-Service-File, das dieses Programm automatisch neu startet."}
+{"id": "p129", "category": "dialekt", "text": "Es zieht ordentlich durch das Fenster, mach es bitte wieder zu."}
+{"id": "p130", "category": "alltag", "text": "Finde den nächsten offenen Baumarkt in meiner unmittelbaren Nähe."}
+{"id": "p131", "category": "ki", "text": "Ersetze alle veralteten Bibliotheksaufrufe durch die neue empfohlene Syntax."}
+{"id": "p132", "category": "zahlen", "text": "Insgesamt haben wir fünfundachtzig von dreihundert Sätzen bereits fertig aufgenommen."}
+{"id": "p133", "category": "ki", "text": "Lege fest, welche Dateien in die Git-Ignore-Datei aufgenommen werden sollen."}
+{"id": "p134", "category": "dialekt", "text": "Das war eine wirklich blöde Idee, aber zum Glück ist nichts passiert."}
+{"id": "p135", "category": "alltag", "text": "Nimm den Termin für morgen Nachmittag wieder aus meinem Kalender heraus."}
+{"id": "p136", "category": "zahlen", "text": "Der Stromverbrauch beträgt im Leerlauf achtundzwanzig Watt und unter Last zweihundert."}
+{"id": "p137", "category": "ki", "text": "Prüfe, ob meine Grafikkarte für dieses Training überhaupt genügend Speicher hat."}
+{"id": "p138", "category": "dialekt", "text": "Warte noch kurz auf mich, ich ziehe mir nur schnell die Jacke an."}
+{"id": "p139", "category": "alltag", "text": "Erinnere mich in zwei Stunden daran, das Wasser im Garten abzudrehen."}
+{"id": "p140", "category": "ki", "text": "Zeige mir alle laufenden Docker-Container mit ihrem aktuellen Speicherverbrauch."}
+{"id": "p141", "category": "dialekt", "text": "Gestern hat es noch wunderbar funktioniert und heute geht plötzlich gar nichts."}
+{"id": "p142", "category": "alltag", "text": "Schreib auf die Einkaufsliste: Butter, Eier, Käse und zwei Liter Wasser."}
+{"id": "p143", "category": "ki", "text": "Erstelle eine kurze Zusammenfassung der Änderungen zwischen diesen zwei Versionen."}
+{"id": "p144", "category": "zahlen", "text": "Seine Telefonnummer beginnt mit null sechs sechs vier und endet auf neunundneunzig."}
+{"id": "p145", "category": "ki", "text": "Gib mir eine Schritt-für-Schritt-Anleitung für die Einrichtung eines SSH-Schlüssels."}
+{"id": "p146", "category": "dialekt", "text": "Ich hätte es fast vergessen, wenn du mich nicht rechtzeitig erinnert hättest."}
+{"id": "p147", "category": "alltag", "text": "Frag Michael, ob wir das Treffen auf nächste Woche verschieben können."}
+{"id": "p148", "category": "zahlen", "text": "Die Abtastrate muss genau sechzehntausend Hertz in Mono sein."}
+{"id": "p149", "category": "ki", "text": "Vergleiche die Laufzeit dieser beiden Funktionen bei großen Eingabedaten."}
+{"id": "p150", "category": "dialekt", "text": "Wir können nicht immer auf andere warten, fangen wir jetzt selbst an."}
+{"id": "p151", "category": "alltag", "text": "Öffne meine Notizen zur Wohnung und suche den Punkt Stromzähler."}
+{"id": "p152", "category": "ki", "text": "Warum gibt dieser Compiler-Befehl eine Warnung wegen ungenutzter Variablen aus?"}
+{"id": "p153", "category": "dialekt", "text": "Schau einmal hinaus, ich glaube es fängt gleich wieder zu schneien an."}
+{"id": "p154", "category": "alltag", "text": "Bestelle beim Bäcker zwei Laibe Bauernbrot für Samstagvormittag."}
+{"id": "p155", "category": "ki", "text": "Schreib einen kurzen Prompt, der die Antworten in einfachem Deutsch einfordert."}
+{"id": "p156", "category": "zahlen", "text": "Die Fehlerrate ist von vierundzwanzig Prozent auf neun Komma zwei gesunken."}
+{"id": "p157", "category": "ki", "text": "Erkläre mir, wozu man einen Adapter beim Trainieren von Sprachmodellen braucht."}
+{"id": "p158", "category": "dialekt", "text": "Der ganze Tag war so vollgepackt, dass ich kaum zum Essen gekommen bin."}
+{"id": "p159", "category": "alltag", "text": "Merke dir, dass der WLAN-Schlüssel unten auf dem Router steht."}
+{"id": "p160", "category": "zahlen", "text": "Der Workshop findet am siebten Oktober von neun bis sechzehn Uhr statt."}
+{"id": "p161", "category": "ki", "text": "Füge ein Kommandozeilenargument hinzu, damit man die Ausgabedatei frei wählen kann."}
+{"id": "p162", "category": "dialekt", "text": "Kannst du mir vielleicht sagen, wo ich den passenden Schraubenschlüssel finde?"}
+{"id": "p163", "category": "alltag", "text": "Mach eine Erinnerung für Montagmorgen, die Rechnungen zu überweisen."}
+{"id": "p164", "category": "ki", "text": "Nenne mir die drei wahrscheinlichsten Ursachen für diesen Netzwerkfehler."}
+{"id": "p165", "category": "dialekt", "text": "Ich sage ja nichts, aber so richtig sauber gearbeitet wurde da nicht."}
+{"id": "p166", "category": "alltag", "text": "Stelle die Bildschirmhelligkeit etwas dunkler, es blendet ziemlich stark."}
+{"id": "p167", "category": "ki", "text": "Schreibe eine Funktion, die Audiodateien automatisch in kleinere Abschnitte teilt."}
+{"id": "p168", "category": "zahlen", "text": "Das Modell hat rund achthundertneun Millionen Parameter und lädt sehr schnell."}
+{"id": "p169", "category": "ki", "text": "Prüfe die Logdatei auf Warnungen, die in den letzten zehn Minuten aufgetreten sind."}
+{"id": "p170", "category": "dialekt", "text": "Bleib noch ein wenig sitzen, der Kaffee ist gleich fertig."}
+{"id": "p171", "category": "alltag", "text": "Schau bitte nach, wann der nächste Sperrmülltermin in unserer Gemeinde ist."}
+{"id": "p172", "category": "zahlen", "text": "Die Temperatur draußen ist heute Nacht auf minus sechs Grad gefallen."}
+{"id": "p173", "category": "ki", "text": "Erzeuge Beispieldaten im JSONL-Format mit genau zehn realistischen Einträgen."}
+{"id": "p174", "category": "dialekt", "text": "Ich bin froh, dass wir das endlich erledigt haben und unsere Ruhe haben."}
+{"id": "p175", "category": "alltag", "text": "Erstelle eine kurze Dankesnachricht für das Geschenk zum Geburtstag."}
+{"id": "p176", "category": "ki", "text": "Sag mir, ob ich für diesen Dienst einen eigenen Benutzer anlegen sollte."}
+{"id": "p177", "category": "dialekt", "text": "Er hat es sicher nicht böse gemeint, er war einfach nur gestresst."}
+{"id": "p178", "category": "alltag", "text": "Speichere den Link zum Artikel in meiner Leseliste für später ab."}
+{"id": "p179", "category": "ki", "text": "Vereinfache diese Bedingung, damit man sie auf den ersten Blick versteht."}
+{"id": "p180", "category": "zahlen", "text": "Der Zählerstand für Strom liegt aktuell bei achtunddreißigtausendvierhundertzehn."}
+{"id": "p181", "category": "ki", "text": "Wie exportiere ich das fertige Modell für die Nutzung auf der CPU?"}
+{"id": "p182", "category": "dialekt", "text": "Mach dir keinen Kopf wegen morgen, wir schaffen das schon irgendwie."}
+{"id": "p183", "category": "alltag", "text": "Finde eine gute Zugverbindung am Samstagvormittag Richtung Salzburg."}
+{"id": "p184", "category": "zahlen", "text": "Wir haben fünf Epochen mit einer Batchgröße von vier eingestellt."}
+{"id": "p185", "category": "ki", "text": "Schreibe einen sauberen Fallback, falls das Hauptprogramm nicht installiert ist."}
+{"id": "p186", "category": "dialekt", "text": "Bei uns zu Hause sagen wir das ganz anders als im Fernsehen."}
+{"id": "p187", "category": "alltag", "text": "Prüfe, ob noch genügend Kaffeebohnen und Milch im Haus sind."}
+{"id": "p188", "category": "ki", "text": "Gib mir eine kurze Übersicht, welche Pakete in dieser Umgebung veraltet sind."}
+{"id": "p189", "category": "dialekt", "text": "Das ist doch eigentlich gar nicht so schwer, wenn man es einmal gesehen hat."}
+{"id": "p190", "category": "alltag", "text": "Notiere die Öffnungszeiten vom Rathaus für nächste Woche Donnerstag."}
+{"id": "p191", "category": "ki", "text": "Baue eine Fortschrittsanzeige in dieses Skript ein, damit ich den Stand sehe."}
+{"id": "p192", "category": "zahlen", "text": "Die Verzögerung sollte unter dreihundert Millisekunden liegen, damit es flüssig wirkt."}
+{"id": "p193", "category": "ki", "text": "Finde die genaue Ursache, warum der Test auf einmal sporadisch fehlschlägt."}
+{"id": "p194", "category": "dialekt", "text": "Nimm einfach das größere Werkzeug, sonst machst du die Schraube kaputt."}
+{"id": "p195", "category": "alltag", "text": "Erinnere mich am Sonntagabend daran, den Müll rechtzeitig hinauszustellen."}
+{"id": "p196", "category": "zahlen", "text": "Das Grundstück hat eine Fläche von siebenhundertachtzig Quadratmetern."}
+{"id": "p197", "category": "ki", "text": "Schreib eine kleine Hilfsfunktion, die Satzzeichen entfernt und alles klein schreibt."}
+{"id": "p198", "category": "dialekt", "text": "Wenn es dir nichts ausmacht, tauschen wir einfach kurz die Plätze."}
+{"id": "p199", "category": "alltag", "text": "Beende alle offenen Erinnerungen, die ich gestern schon erledigt habe."}
+{"id": "p200", "category": "ki", "text": "Welche Vorteile hat ein kleiner Adapter gegenüber dem kompletten Neutrainieren?"}
+{"id": "p201", "category": "dialekt", "text": "Ich habe ihm schon dreimal geschrieben, aber er meldet sich einfach nicht."}
+{"id": "p202", "category": "alltag", "text": "Suche einen ruhigen Treffpunkt in der Innenstadt für einen schnellen Kaffee."}
+{"id": "p203", "category": "ki", "text": "Erstelle ein neues Branch-Konzept für unser kleines Team mit zwei Entwicklern."}
+{"id": "p204", "category": "zahlen", "text": "Die Datei enthält exakt zweihundertvierzig Zeilen und zwölf Spalten."}
+{"id": "p205", "category": "ki", "text": "Wandle diese Liste in ein gültiges Markdown-Dokument mit Überschriften um."}
+{"id": "p206", "category": "dialekt", "text": "Da oben auf dem Berg hat es heute sicher schon wieder frischen Schnee."}
+{"id": "p207", "category": "alltag", "text": "Erinnere mich daran, dem Nachbarn sein geliehenes Gerät zurückzugeben."}
+{"id": "p208", "category": "zahlen", "text": "Das Auto wurde im Jahr zweitausendneunzehn gebaut und hat neunzigtausend Kilometer."}
+{"id": "p209", "category": "ki", "text": "Sag mir, ob dieser Befehl bestehende Dateien ohne Rückfrage überschreibt."}
+{"id": "p210", "category": "dialekt", "text": "Es bringt nichts, wenn wir jetzt noch stundenlang über Kleinigkeiten streiten."}
+{"id": "p211", "category": "alltag", "text": "Starte meine Fokuszeit für die nächsten fünfundvierzig Minuten."}
+{"id": "p212", "category": "ki", "text": "Schreib eine kurze Warnung in das Skript, wenn der Eingangsordner leer ist."}
+{"id": "p213", "category": "dialekt", "text": "Das schmeckt wirklich ausgezeichnet, hast du das nach dem neuen Rezept gemacht?"}
+{"id": "p214", "category": "alltag", "text": "Trage den Arzttermin für nächste Woche Mittwoch um zehn Uhr fünfzehn ein."}
+{"id": "p215", "category": "ki", "text": "Überprüfe, ob die Dateiberechtigungen für den Webserver korrekt gesetzt sind."}
+{"id": "p216", "category": "zahlen", "text": "Der Gesamtpreis nach Steuer beträgt dreihundertneunzehn Euro und achtzig Cent."}
+{"id": "p217", "category": "ki", "text": "Erstelle eine minimale Beispielkonfiguration, die ich sofort testen kann."}
+{"id": "p218", "category": "dialekt", "text": "Ich muss nur noch kurz telefonieren, dann bin ich sofort bei dir."}
+{"id": "p219", "category": "alltag", "text": "Lies mir die Wetterwarnung für die kommende Nacht vollständig vor."}
+{"id": "p220", "category": "zahlen", "text": "Wir verwenden sechzehn Bit Gleitkommazahlen, damit weniger Speicher gebraucht wird."}
+{"id": "p221", "category": "ki", "text": "Erkläre den Unterschied zwischen Arbeitsspeicher und Grafikspeicher ganz ohne Fachwörter."}
+{"id": "p222", "category": "dialekt", "text": "Warum hast du nichts gesagt, dass du schon früher losfahren wolltest?"}
+{"id": "p223", "category": "alltag", "text": "Speichere das Kennwort für das neue Konto sicher in meinem Passwortmanager."}
+{"id": "p224", "category": "ki", "text": "Schreib ein kurzes Skript, das doppelte Zeilen aus einer Textdatei löscht."}
+{"id": "p225", "category": "dialekt", "text": "Das hat er wirklich gut hinbekommen, obwohl es am Anfang schwierig aussah."}
+{"id": "p226", "category": "alltag", "text": "Schalte den Wecker für morgen aus, weil ich morgen Urlaub habe."}
+{"id": "p227", "category": "ki", "text": "Teile dieses große Problem in drei kleine und lösbare Arbeitsschritte auf."}
+{"id": "p228", "category": "zahlen", "text": "Die Verbindung nutzt die Adresse eins neun zwei Punkt eins sechs acht Punkt eins."}
+{"id": "p229", "category": "ki", "text": "Wie prüfe ich die Integrität einer heruntergeladenen Datei mit einer Prüfsumme?"}
+{"id": "p230", "category": "dialekt", "text": "Mir tun die Füße weh, weil wir den ganzen Nachmittag herumgelaufen sind."}
+{"id": "p231", "category": "alltag", "text": "Füge meiner Wochenplanung noch eine Stunde Sport am Donnerstag hinzu."}
+{"id": "p232", "category": "zahlen", "text": "Die maximale Dauer pro Sprachdatei beträgt exakt dreißig Sekunden."}
+{"id": "p233", "category": "ki", "text": "Schreib den Inhalt dieser Konfigurationsdatei übersichtlich mit kurzen Kommentaren."}
+{"id": "p234", "category": "dialekt", "text": "Er kommt bestimmt gleich, der Verkehr ist um diese Uhrzeit immer dicht."}
+{"id": "p235", "category": "alltag", "text": "Schau nach, ob der Drucker noch genug Papier und Toner hat."}
+{"id": "p236", "category": "ki", "text": "Nenne mir einen sicheren Weg, um alte Backups automatisch zu löschen."}
+{"id": "p237", "category": "dialekt", "text": "Ich hätte nicht gedacht, dass wir heute noch vor dem Dunkelwerden fertig werden."}
+{"id": "p238", "category": "alltag", "text": "Schreib mir eine kurze Liste mit den wichtigsten Punkten für das Telefonat."}
+{"id": "p239", "category": "ki", "text": "Behebe den Fehler beim Importieren und teste danach alle Module erneut."}
+{"id": "p240", "category": "zahlen", "text": "Es fehlen noch genau zweiundsechzig Einträge bis zum Ziel von dreihundert."}
+{"id": "p241", "category": "ki", "text": "Erkläre mir kurz, was dieser Parameter in der Trainingskonfiguration bewirkt."}
+{"id": "p242", "category": "dialekt", "text": "Mach keinen Unsinn mit dem Gerät, sonst dürfen wir alles neu einstellen."}
+{"id": "p243", "category": "alltag", "text": "Stelle sicher, dass die Ersatzbatterien in der oberen Schublade liegen."}
+{"id": "p244", "category": "zahlen", "text": "Das Netzwerk überträgt momentan rund dreihundert Megabit pro Sekunde stabil."}
+{"id": "p245", "category": "ki", "text": "Lass die Tests einmal durchlaufen und gib mir nur die fehlgeschlagenen aus."}
+{"id": "p246", "category": "dialekt", "text": "Bei diesem Wetter bleibe ich lieber drinnen und trinke eine warme Tasse Tee."}
+{"id": "p247", "category": "alltag", "text": "Erstelle eine Erinnerung für nächsten Monat, die Versicherung zu prüfen."}
+{"id": "p248", "category": "ki", "text": "Erzeuge aus diesem Text eine kurze Anleitung mit nummerierten Arbeitsschritten."}
+{"id": "p249", "category": "dialekt", "text": "Es geht doch nichts über ein ehrliches Gespräch ohne langes Herumgerede."}
+{"id": "p250", "category": "alltag", "text": "Finde die E-Mail mit der letzten Rechnung von meinem Stromanbieter."}
+{"id": "p251", "category": "ki", "text": "Überprüfe, ob mein Mikrofon die richtige Lautstärke ohne Übersteuerung liefert."}
+{"id": "p252", "category": "zahlen", "text": "Die Quote verbesserte sich nach dem ersten Durchlauf um achtzehn Prozent."}
+{"id": "p253", "category": "ki", "text": "Schreib ein kurzes Vorwort für dieses Projekt in ruhigem und klarem Ton."}
+{"id": "p254", "category": "dialekt", "text": "Das liegt doch ganz offensichtlich an dem Stecker und nicht am Gerät."}
+{"id": "p255", "category": "alltag", "text": "Notiere, dass ich morgen beim Arzt das Rezept abholen muss."}
+{"id": "p256", "category": "zahlen", "text": "Die Sitzung dauerte genau eine Stunde und fünfunddreißig Minuten."}
+{"id": "p257", "category": "ki", "text": "Gib mir eine kurze Warnung, wenn die Trainingsdaten zu wenig Abwechslung haben."}
+{"id": "p258", "category": "dialekt", "text": "Wenn du noch etwas brauchst, sag es mir lieber gleich als erst morgen."}
+{"id": "p259", "category": "alltag", "text": "Schalte das Radio in der Küche aus und mach die Tür zu."}
+{"id": "p260", "category": "ki", "text": "Erstelle eine saubere Schnittstelle zwischen der Datenbank und der Benutzeroberfläche."}
+{"id": "p261", "category": "dialekt", "text": "Das verstehe ich beim besten Willen nicht, warum das so kompliziert gebaut ist."}
+{"id": "p262", "category": "alltag", "text": "Erinnere mich in einer Stunde daran, die E-Mail noch abzuschicken."}
+{"id": "p263", "category": "ki", "text": "Prüfe, ob alle Abhängigkeiten in der Projektdatei auf der richtigen Version stehen."}
+{"id": "p264", "category": "zahlen", "text": "Der Abstand zwischen den beiden Balken beträgt genau einhundertzwanzig Zentimeter."}
+{"id": "p265", "category": "ki", "text": "Formatiere den folgenden Absatz so, dass man ihn leicht überfliegen kann."}
+{"id": "p266", "category": "dialekt", "text": "Früher war alles ein bisschen einfacher, aber dafür heute deutlich schneller."}
+{"id": "p267", "category": "alltag", "text": "Plane für den Weg zum Bahnhof mindestens zwanzig Minuten Puffer ein."}
+{"id": "p268", "category": "zahlen", "text": "Im dritten Quartal stieg der Verbrauch auf viertausenddreihundert Kilowattstunden."}
+{"id": "p269", "category": "ki", "text": "Vergleiche meine Ausgabe mit dem Zieltext und markiere alle Abweichungen."}
+{"id": "p270", "category": "dialekt", "text": "Gib gut acht auf den Stufen, draußen ist es heute ziemlich glatt."}
+{"id": "p271", "category": "alltag", "text": "Füge noch Nudeln, Tomaten und Knoblauch zur Einkaufsliste hinzu."}
+{"id": "p272", "category": "ki", "text": "Finde eine einfache Methode, um die Audioqualität automatisch zu überprüfen."}
+{"id": "p273", "category": "dialekt", "text": "Wir müssen das jetzt nicht überstürzen, morgen ist auch noch ein Tag."}
+{"id": "p274", "category": "alltag", "text": "Prüfe, ob ich für morgen schon alle nötigen Unterlagen eingepackt habe."}
+{"id": "p275", "category": "ki", "text": "Erkläre mir, wie ich den Adapter später wieder sauber vom Modell trenne."}
+{"id": "p276", "category": "zahlen", "text": "Die Datei hat den Zeitstempel vom neunten August um zweiundzwanzig Uhr zehn."}
+{"id": "p277", "category": "ki", "text": "Sichere den besten Zustand während des Trainings automatisch auf der Festplatte."}
+{"id": "p278", "category": "dialekt", "text": "Ich bin schon neugierig, wie gut das Ergebnis beim ersten Versuch wird."}
+{"id": "p279", "category": "alltag", "text": "Schreibe eine kurze Notiz mit den Maßen für das neue Regal."}
+{"id": "p280", "category": "zahlen", "text": "Das Signal hat eine Lautstärke von minus vierzehn Dezibel ohne Übersteuerung."}
+{"id": "p281", "category": "ki", "text": "Fasse alle wichtigen Befehle auf einer einzigen kurzen Seite zusammen."}
+{"id": "p282", "category": "dialekt", "text": "Da kann man nichts machen, wir müssen halt noch ein wenig warten."}
+{"id": "p283", "category": "alltag", "text": "Erinnere mich am Freitag daran, meine Arbeitszeiten für die Woche einzutragen."}
+{"id": "p284", "category": "ki", "text": "Übertrage diese Logik in eine separate Datei, damit alles übersichtlich bleibt."}
+{"id": "p285", "category": "dialekt", "text": "Ich habe den Eindruck, dass der Lüfter seit dem Update viel ruhiger läuft."}
+{"id": "p286", "category": "alltag", "text": "Suche meine Notiz vom letzten Sommer über die Reparatur im Keller."}
+{"id": "p287", "category": "ki", "text": "Schreib einen Testfall für eine leere Eingabe und eine sehr lange Eingabe."}
+{"id": "p288", "category": "zahlen", "text": "Von insgesamt fünfzig Versuchen haben siebenundvierzig auf Anhieb funktioniert."}
+{"id": "p289", "category": "ki", "text": "Prüfe, ob die Sprachsteuerung meine Fachbegriffe weiterhin richtig erkennt."}
+{"id": "p290", "category": "dialekt", "text": "Sag mir bitte rechtzeitig Bescheid, falls dir noch etwas einfällt."}
+{"id": "p291", "category": "alltag", "text": "Stelle die Erinnerung auf jeden Montag um neun Uhr morgens ein."}
+{"id": "p292", "category": "zahlen", "text": "Das Backup liegt auf Laufwerk zwei und belegt genau sechsundneunzig Gigabyte."}
+{"id": "p293", "category": "ki", "text": "Zeige mir die Unterschiede zwischen dem Basismodell und dem trainierten Modell."}
+{"id": "p294", "category": "dialekt", "text": "Es war ein langer Tag, jetzt freue ich mich wirklich auf Feierabend."}
+{"id": "p295", "category": "alltag", "text": "Lösche die alten Sprachaufnahmen erst, wenn das fertige Modell geprüft ist."}
+{"id": "p296", "category": "ki", "text": "Setze eine einfache Regel auf, damit der Zieltext immer in Hochdeutsch bleibt."}
+{"id": "p297", "category": "dialekt", "text": "Alles zusammen genommen hat sich die ganze Arbeit wirklich ausgezahlt."}
+{"id": "p298", "category": "alltag", "text": "Lies dir diesen Satz laut vor und sprich ihn ganz normal auf Kärntnerisch."}
+{"id": "p299", "category": "ki", "text": "Speichere das fertige Modell in beiden Formaten für schnelle lokale Nutzung."}
+{"id": "p300", "category": "zahlen", "text": "Damit sind alle dreihundert Aufnahmen mit durchschnittlich fünf Sekunden abgeschlossen."}
